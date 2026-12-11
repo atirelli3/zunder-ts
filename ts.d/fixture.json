@@ -1,0 +1,1446 @@
+{
+ "ls": [
+  {
+   "name": "main",
+   "id": "d5592048-540c-4feb-8580-6013bb4f88cf",
+   "created": 1796807117,
+   "last_active": 1796807122,
+   "window_count": 3,
+   "attached": true,
+   "width": 186,
+   "height": 47,
+   "windows": [
+    {
+     "id": "6aa4f9b8-1d4c-411d-9691-fcefa0f8288b",
+     "title": "zsh",
+     "workspace": 1,
+     "cwd": "/home/user"
+    },
+    {
+     "id": "ae961c66-78d7-4ed3-ae00-d4e49a98e3f3",
+     "title": "tool",
+     "workspace": 3,
+     "cwd": "/home/user"
+    },
+    {
+     "id": "f2606315-3aad-40ad-9f72-c510041cda99",
+     "title": "work",
+     "workspace": 2,
+     "cwd": "/home/user"
+    }
+   ],
+   "current_workspace": 1,
+   "dir": "~"
+  }
+ ],
+ "windows": {
+  "current_workspace": 1,
+  "focused_index": 0,
+  "focused_window_id": "6aa4f9b8-1d4c-411d-9691-fcefa0f8288b",
+  "message": "command executed",
+  "shell": "zsh",
+  "success": true,
+  "total": 3,
+  "windows": [
+   {
+    "agent_state": "none",
+    "cwd": "/home/user",
+    "display_name": "zsh",
+    "focused": true,
+    "height": 45,
+    "history_rows": 0,
+    "index": 0,
+    "minimized": false,
+    "minimized_at": 0,
+    "pid": 3332,
+    "pty_id": "9e0d92d4-be9b-4907-9b79-d3c1c2ba9623",
+    "revision": 7639,
+    "title": "zsh",
+    "tty": "/dev/pts/1",
+    "width": 162,
+    "window_id": "6aa4f9b8-1d4c-411d-9691-fcefa0f8288b",
+    "workspace": 1,
+    "x": 24,
+    "y": 0
+   },
+   {
+    "agent_state": "none",
+    "custom_name": "tool",
+    "cwd": "/home/user",
+    "display_name": "tool",
+    "focused": false,
+    "foreground_cmd": "spf",
+    "height": 22,
+    "history_rows": 0,
+    "index": 1,
+    "minimized": false,
+    "minimized_at": 0,
+    "pid": 3342,
+    "pty_id": "bbc5dd33-c2df-4fc4-88f7-a977737fa7e2",
+    "revision": 2685,
+    "title": "superfile",
+    "tty": "/dev/pts/2",
+    "width": 81,
+    "window_id": "ae961c66-78d7-4ed3-ae00-d4e49a98e3f3",
+    "workspace": 3,
+    "x": 66,
+    "y": 12
+   },
+   {
+    "agent_state": "none",
+    "custom_name": "work",
+    "cwd": "/home/user",
+    "display_name": "work",
+    "focused": false,
+    "foreground_cmd": "nvim",
+    "height": 22,
+    "history_rows": 0,
+    "index": 2,
+    "minimized": false,
+    "minimized_at": 0,
+    "pid": 3350,
+    "pty_id": "3a743f5d-340f-4308-84cf-91ae3d8edef5",
+    "revision": 20740,
+    "title": "nvim",
+    "tty": "/dev/pts/3",
+    "width": 81,
+    "window_id": "f2606315-3aad-40ad-9f72-c510041cda99",
+    "workspace": 2,
+    "x": 66,
+    "y": 12
+   }
+  ],
+  "workspace_windows": [
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "workspaces": {
+  "current_workspace": 1,
+  "message": "command executed",
+  "order": null,
+  "success": true,
+  "workspaces": [
+   {
+    "accent": "",
+    "current": true,
+    "focus_history": [
+     "6aa4f9b8-1d4c-411d-9691-fcefa0f8288b"
+    ],
+    "focused_window_id": "6aa4f9b8-1d4c-411d-9691-fcefa0f8288b",
+    "name": "home",
+    "window_count": 1,
+    "workspace": 1
+   },
+   {
+    "accent": "",
+    "current": false,
+    "focused_window_id": "f2606315-3aad-40ad-9f72-c510041cda99",
+    "name": "work",
+    "window_count": 1,
+    "workspace": 2
+   },
+   {
+    "accent": "",
+    "current": false,
+    "focused_window_id": "ae961c66-78d7-4ed3-ae00-d4e49a98e3f3",
+    "name": "tool",
+    "window_count": 1,
+    "workspace": 3
+   },
+   {
+    "accent": "",
+    "current": false,
+    "focused_window_id": "",
+    "name": "",
+    "window_count": 0,
+    "workspace": 4
+   },
+   {
+    "accent": "",
+    "current": false,
+    "focused_window_id": "",
+    "name": "",
+    "window_count": 0,
+    "workspace": 5
+   },
+   {
+    "accent": "",
+    "current": false,
+    "focused_window_id": "",
+    "name": "",
+    "window_count": 0,
+    "workspace": 6
+   },
+   {
+    "accent": "",
+    "current": false,
+    "focused_window_id": "",
+    "name": "",
+    "window_count": 0,
+    "workspace": 7
+   },
+   {
+    "accent": "",
+    "current": false,
+    "focused_window_id": "",
+    "name": "",
+    "window_count": 0,
+    "workspace": 8
+   },
+   {
+    "accent": "",
+    "current": false,
+    "focused_window_id": "",
+    "name": "",
+    "window_count": 0,
+    "workspace": 9
+   }
+  ]
+ },
+ "actions": {
+  "actions": [
+   {
+    "name": "launcher",
+    "title": "Run a program",
+    "category": "Run",
+    "description": "Open the app launcher"
+   },
+   {
+    "name": "start_screensaver",
+    "title": "Start the screen saver",
+    "category": "View",
+    "description": "Start the screen saver now"
+   },
+   {
+    "name": "screenshot_window",
+    "title": "Screenshot this window",
+    "category": "Window",
+    "description": "Screenshot this window"
+   },
+   {
+    "name": "screenshot",
+    "title": "Screenshot a region",
+    "category": "Window",
+    "description": "Pick what to screenshot"
+   },
+   {
+    "name": "screenshot_screen",
+    "title": "Screenshot the screen",
+    "category": "Window",
+    "description": "Screenshot the whole screen"
+   },
+   {
+    "name": "paste_image",
+    "title": "Paste the clipboard image as a file path",
+    "category": "Clipboard",
+    "description": "Paste the clipboard image as a file path"
+   },
+   {
+    "name": "new_window",
+    "title": "New window",
+    "category": "Window",
+    "description": "New window"
+   },
+   {
+    "name": "new_window_ssh",
+    "title": "New window that runs the focused pane's ssh",
+    "category": "Window",
+    "description": "New window that runs the focused pane's ssh"
+   },
+   {
+    "name": "new_window_on_host",
+    "title": "New window on another machine",
+    "category": "Window",
+    "description": "Open a new window on another machine"
+   },
+   {
+    "name": "close_window",
+    "title": "Close window",
+    "category": "Window",
+    "description": "Close window"
+   },
+   {
+    "name": "prefix_rename_window",
+    "title": "Rename window",
+    "category": "Window",
+    "description": "Rename window"
+   },
+   {
+    "name": "prefix_fullscreen",
+    "title": "Toggle zoom",
+    "category": "Window",
+    "description": "Fullscreen current window"
+   },
+   {
+    "name": "minimize_prefix_focused",
+    "title": "Minimize window",
+    "category": "Window",
+    "description": "Minimize window"
+   },
+   {
+    "name": "restore_all",
+    "title": "Restore all minimized",
+    "category": "Window",
+    "description": "Restore all minimized"
+   },
+   {
+    "name": "minimize_prefix_focus_only",
+    "title": "Focus only: minimize the other windows",
+    "category": "Window",
+    "description": "Focus only: minimize the other windows"
+   },
+   {
+    "name": "toggle_tiling",
+    "title": "Toggle tiling",
+    "category": "Layout",
+    "description": "Toggle tiling mode"
+   },
+   {
+    "name": "split_horizontal",
+    "title": "Split horizontal",
+    "category": "Layout",
+    "description": "Split the window horizontally (top/bottom)"
+   },
+   {
+    "name": "split_ssh_horizontal",
+    "title": "Split horizontal, and run the focused pane's ssh",
+    "category": "Layout",
+    "description": "Split top/bottom, and run the focused pane's ssh in the new pane"
+   },
+   {
+    "name": "split_vertical",
+    "title": "Split vertical",
+    "category": "Layout",
+    "description": "Split the window vertically (left/right)"
+   },
+   {
+    "name": "split_ssh_vertical",
+    "title": "Split vertical, and run the focused pane's ssh",
+    "category": "Layout",
+    "description": "Split left/right, and run the focused pane's ssh in the new pane"
+   },
+   {
+    "name": "smart_split",
+    "title": "Smart split",
+    "category": "Layout",
+    "description": "Smart split"
+   },
+   {
+    "name": "toggle_shared_borders",
+    "title": "Toggle shared borders",
+    "category": "Layout",
+    "description": "Toggle shared borders between neighbouring panes"
+   },
+   {
+    "name": "rotate_split",
+    "title": "Rotate split",
+    "category": "Layout",
+    "description": "Rotate split"
+   },
+   {
+    "name": "equalize_splits",
+    "title": "Equalize splits",
+    "category": "Layout",
+    "description": "Equalize all split ratios"
+   },
+   {
+    "name": "cycle_tiling_scheme",
+    "title": "Cycle tiling scheme",
+    "category": "Layout",
+    "description": "Cycle the workspace's tiling scheme: spiral, longest side, alternate, smart split"
+   },
+   {
+    "name": "set_tiling_scheme_spiral",
+    "title": "Set tiling scheme: spiral",
+    "category": "Layout",
+    "description": "Set the workspace's tiling scheme to spiral"
+   },
+   {
+    "name": "set_tiling_scheme_longest_side",
+    "title": "Set tiling scheme: longest side",
+    "category": "Layout",
+    "description": "Set the workspace's tiling scheme to longest side"
+   },
+   {
+    "name": "set_tiling_scheme_alternate",
+    "title": "Set tiling scheme: alternate",
+    "category": "Layout",
+    "description": "Set the workspace's tiling scheme to alternate"
+   },
+   {
+    "name": "set_tiling_scheme_smart_split",
+    "title": "Set tiling scheme: smart split",
+    "category": "Layout",
+    "description": "Set the workspace's tiling scheme to smart split"
+   },
+   {
+    "name": "cycle_master_position",
+    "title": "Cycle master position",
+    "category": "Layout",
+    "description": "Move the master panes to the next side: left, right, top, bottom, center"
+   },
+   {
+    "name": "set_master_position_left",
+    "title": "Set master position: left",
+    "category": "Layout",
+    "description": "Put the master panes on the left"
+   },
+   {
+    "name": "set_master_position_right",
+    "title": "Set master position: right",
+    "category": "Layout",
+    "description": "Put the master panes on the right"
+   },
+   {
+    "name": "set_master_position_top",
+    "title": "Set master position: top",
+    "category": "Layout",
+    "description": "Put the master panes at the top"
+   },
+   {
+    "name": "set_master_position_bottom",
+    "title": "Set master position: bottom",
+    "category": "Layout",
+    "description": "Put the master panes at the bottom"
+   },
+   {
+    "name": "set_master_position_center",
+    "title": "Set master position: center",
+    "category": "Layout",
+    "description": "Put the master panes in the center, with the stack on both sides"
+   },
+   {
+    "name": "add_master",
+    "title": "Add a master pane",
+    "category": "Layout",
+    "description": "Make one more pane a master pane"
+   },
+   {
+    "name": "remove_master",
+    "title": "Remove a master pane",
+    "category": "Layout",
+    "description": "Make one pane fewer a master pane"
+   },
+   {
+    "name": "swap_with_master",
+    "title": "Swap with master pane",
+    "category": "Layout",
+    "description": "Swap the focused pane with the master pane"
+   },
+   {
+    "name": "focus_master",
+    "title": "Focus master pane",
+    "category": "Layout",
+    "description": "Focus the master pane"
+   },
+   {
+    "name": "snap_fullscreen",
+    "title": "Snap fullscreen",
+    "category": "Layout",
+    "description": "Fullscreen"
+   },
+   {
+    "name": "layout_prefix_save",
+    "title": "Save layout",
+    "category": "Layout",
+    "description": "Save the current layout"
+   },
+   {
+    "name": "layout_prefix_load",
+    "title": "Load layout",
+    "category": "Layout",
+    "description": "Open the layout picker"
+   },
+   {
+    "name": "prefix_next_window",
+    "title": "Next window",
+    "category": "Navigation",
+    "description": "Next window"
+   },
+   {
+    "name": "prefix_prev_window",
+    "title": "Previous window",
+    "category": "Navigation",
+    "description": "Previous window"
+   },
+   {
+    "name": "workspace_prefix_switch_1",
+    "title": "Workspace 1",
+    "category": "Navigation",
+    "description": "Workspace 1"
+   },
+   {
+    "name": "workspace_prefix_switch_2",
+    "title": "Workspace 2",
+    "category": "Navigation",
+    "description": "Workspace 2"
+   },
+   {
+    "name": "workspace_prefix_switch_3",
+    "title": "Workspace 3",
+    "category": "Navigation",
+    "description": "Workspace 3"
+   },
+   {
+    "name": "workspace_prefix_switch_4",
+    "title": "Workspace 4",
+    "category": "Navigation",
+    "description": "Workspace 4"
+   },
+   {
+    "name": "workspace_prefix_switch_5",
+    "title": "Workspace 5",
+    "category": "Navigation",
+    "description": "Workspace 5"
+   },
+   {
+    "name": "workspace_prefix_switch_6",
+    "title": "Workspace 6",
+    "category": "Navigation",
+    "description": "Workspace 6"
+   },
+   {
+    "name": "workspace_prefix_switch_7",
+    "title": "Workspace 7",
+    "category": "Navigation",
+    "description": "Workspace 7"
+   },
+   {
+    "name": "workspace_prefix_switch_8",
+    "title": "Workspace 8",
+    "category": "Navigation",
+    "description": "Workspace 8"
+   },
+   {
+    "name": "workspace_prefix_switch_9",
+    "title": "Workspace 9",
+    "category": "Navigation",
+    "description": "Workspace 9"
+   },
+   {
+    "name": "next_workspace",
+    "title": "Next workspace",
+    "category": "Navigation",
+    "description": "Switch to the next workspace that has panes"
+   },
+   {
+    "name": "prev_workspace",
+    "title": "Previous workspace",
+    "category": "Navigation",
+    "description": "Switch to the previous workspace that has panes"
+   },
+   {
+    "name": "next_saved_layout",
+    "title": "Next layout",
+    "category": "Layout",
+    "description": "Load the next saved layout"
+   },
+   {
+    "name": "prev_saved_layout",
+    "title": "Previous layout",
+    "category": "Layout",
+    "description": "Load the previous saved layout"
+   },
+   {
+    "name": "toggle_multifocus_active",
+    "title": "Toggle multifocus",
+    "category": "Window",
+    "description": "Add or remove the focused pane from multifocus"
+   },
+   {
+    "name": "toggle_multifocus_all",
+    "title": "Toggle multifocus on all panes",
+    "category": "Window",
+    "description": "Add all panes on the workspace to multifocus, or clear it"
+   },
+   {
+    "name": "close_workspace",
+    "title": "Close workspace",
+    "category": "Window",
+    "description": "Close every pane on a workspace, after a confirmation"
+   },
+   {
+    "name": "workspace_prefix_rename",
+    "title": "Rename workspace",
+    "category": "Window",
+    "description": "Rename workspace"
+   },
+   {
+    "name": "clear_multifocus",
+    "title": "Clear multifocus",
+    "category": "Window",
+    "description": "Take every pane out of multifocus"
+   },
+   {
+    "name": "layout_bsp",
+    "title": "Layout: BSP tiling",
+    "category": "Layout",
+    "description": "Tile the workspace as a BSP tree"
+   },
+   {
+    "name": "layout_master_stack",
+    "title": "Layout: master-stack",
+    "category": "Layout",
+    "description": "Tile the workspace as master and stack"
+   },
+   {
+    "name": "layout_scrolling",
+    "title": "Layout: scrolling (niri-style)",
+    "category": "Layout",
+    "description": "Tile the workspace as scrolling columns"
+   },
+   {
+    "name": "layout_off",
+    "title": "Layout: disable tiling",
+    "category": "Layout",
+    "description": "Turn tiling off on the workspace"
+   },
+   {
+    "name": "scroll_cycle_width",
+    "title": "Scroll: cycle column width",
+    "category": "Layout",
+    "description": "Scroll: cycle column width"
+   },
+   {
+    "name": "scroll_maximize",
+    "title": "Scroll: maximize column width",
+    "category": "Layout",
+    "description": "Scroll: maximize column width"
+   },
+   {
+    "name": "scroll_consume",
+    "title": "Scroll: move window into the column below",
+    "category": "Layout",
+    "description": "Scroll: move window into the column below"
+   },
+   {
+    "name": "scroll_expel",
+    "title": "Scroll: move window out to its own column",
+    "category": "Layout",
+    "description": "Scroll: move window out to its own column"
+   },
+   {
+    "name": "edit_scrollback",
+    "title": "Edit the scrollback in the editor",
+    "category": "Window",
+    "description": "Open the scrollback in the editor"
+   },
+   {
+    "name": "clear_scrollback",
+    "title": "Clear the scrollback",
+    "category": "Window",
+    "description": "Clear the scrollback and the screen above the prompt"
+   },
+   {
+    "name": "window_prefix_float",
+    "title": "Toggle floating",
+    "category": "Window",
+    "description": "Float the pane or tile it. A TML popup becomes a pane, and a TML pane a popup"
+   },
+   {
+    "name": "all_windows",
+    "title": "All windows",
+    "category": "Navigation",
+    "description": "Go to a pane of this session"
+   },
+   {
+    "name": "new_session",
+    "title": "New session",
+    "category": "Session",
+    "description": "Make a session, asking which machine"
+   },
+   {
+    "name": "open_settings",
+    "title": "Settings",
+    "category": "Session",
+    "description": "Open settings"
+   },
+   {
+    "name": "prefix_agents_settings",
+    "title": "Agents: settings, install and update integrations",
+    "category": "Session",
+    "description": "Open the Agents settings"
+   },
+   {
+    "name": "open_keybind_presets",
+    "title": "Keybind preset",
+    "category": "Session",
+    "description": "Choose the keys: tuios, tmux, screen or zellij"
+   },
+   {
+    "name": "use_simple_controls",
+    "title": "Use simple controls",
+    "category": "Session",
+    "description": "Use simple controls: buttons on the dock, no window mode"
+   },
+   {
+    "name": "use_keyboard_controls",
+    "title": "Use keyboard controls",
+    "category": "Session",
+    "description": "Use keyboard controls: the leader key and window mode"
+   },
+   {
+    "name": "theme_picker",
+    "title": "Theme picker",
+    "category": "Session",
+    "description": "Choose a theme"
+   },
+   {
+    "name": "look_picker",
+    "title": "Choose a look",
+    "category": "Session",
+    "description": "Choose a look: a theme with its borders and dock"
+   },
+   {
+    "name": "share_look",
+    "title": "Share my look",
+    "category": "Session",
+    "description": "Share my look"
+   },
+   {
+    "name": "edit_theme",
+    "title": "Edit theme",
+    "category": "Session",
+    "description": "Edit the current theme"
+   },
+   {
+    "name": "prefix_keybinds",
+    "title": "Keybind manager",
+    "category": "Keybind",
+    "description": "Open the keybind manager"
+   },
+   {
+    "name": "restart_daemon",
+    "title": "Restart the daemon",
+    "category": "Session",
+    "description": "Restart the daemon with the newest tuios installed"
+   },
+   {
+    "name": "reload_config",
+    "title": "Reload config",
+    "category": "Session",
+    "description": "Reload the config file"
+   },
+   {
+    "name": "prefix_toggle_sidebar",
+    "title": "Toggle sidebar",
+    "category": "Session",
+    "description": "Toggle the session sidebar"
+   },
+   {
+    "name": "toggle_focus_follows_mouse",
+    "title": "Toggle focus follows mouse",
+    "category": "Session",
+    "description": "Toggle focus follows mouse"
+   },
+   {
+    "name": "prefix_session_switcher",
+    "title": "Switch session",
+    "category": "Session",
+    "description": "Go to a session"
+   },
+   {
+    "name": "prefix_new_task",
+    "title": "New task",
+    "category": "Session",
+    "description": "Write a new task card"
+   },
+   {
+    "name": "add_machine",
+    "title": "Add a machine",
+    "category": "Session",
+    "description": "Add a machine"
+   },
+   {
+    "name": "next_host",
+    "title": "Next machine",
+    "category": "Session",
+    "description": "Go to the next machine"
+   },
+   {
+    "name": "prev_host",
+    "title": "Previous machine",
+    "category": "Session",
+    "description": "Go to the previous machine"
+   },
+   {
+    "name": "open_mailbox",
+    "title": "Agents: open mailbox",
+    "category": "Agents",
+    "description": "Open the agents' mailbox"
+   },
+   {
+    "name": "prefix_inbox",
+    "title": "Agents: what needs you",
+    "category": "Agents",
+    "description": "Open the agents view"
+   },
+   {
+    "name": "new_agent",
+    "title": "Agents: start an agent",
+    "category": "Agents",
+    "description": "Start an agent: open the New agent sheet of the agents view"
+   },
+   {
+    "name": "dispatch_pause",
+    "title": "Agents: pause all task dispatch",
+    "category": "Agents",
+    "description": "Pause all task dispatch"
+   },
+   {
+    "name": "dispatch_resume",
+    "title": "Agents: start task dispatch again",
+    "category": "Agents",
+    "description": "Start task dispatch again"
+   },
+   {
+    "name": "prefix_transfers",
+    "title": "Copies between machines",
+    "category": "Files",
+    "description": "Show the copies between machines"
+   },
+   {
+    "name": "prefix_next_attention",
+    "title": "Agents: go to the oldest waiting",
+    "category": "Agents",
+    "description": "Jump to the oldest item needing you"
+   },
+   {
+    "name": "next_agent",
+    "title": "Agents: next agent",
+    "category": "Agents",
+    "description": "Next agent pane, in the rail's order"
+   },
+   {
+    "name": "prev_agent",
+    "title": "Agents: previous agent",
+    "category": "Agents",
+    "description": "Previous agent pane, in the rail's order"
+   },
+   {
+    "name": "prefix_review",
+    "title": "Agents: Review changes of the focused pane",
+    "category": "Agents",
+    "description": "Review the focused pane's changes"
+   },
+   {
+    "name": "prefix_mail",
+    "title": "Agents: mail for you",
+    "category": "Agents",
+    "description": "Open the agents view on the mail for you"
+   },
+   {
+    "name": "toggle_help",
+    "title": "Show help",
+    "category": "Session",
+    "description": "Toggle help"
+   },
+   {
+    "name": "debug_prefix_logs",
+    "title": "Show logs",
+    "category": "Session",
+    "description": "Toggle log viewer"
+   },
+   {
+    "name": "prefix_scrollback",
+    "title": "Toggle scrollback browser",
+    "category": "Session",
+    "description": "Open the scrollback browser"
+   },
+   {
+    "name": "choose_tree",
+    "title": "Panes: find a pane in every session",
+    "category": "Session",
+    "description": "Find a pane in every session and go to it"
+   },
+   {
+    "name": "goto_picker",
+    "title": "Go to: an agent, session, workspace or pane",
+    "category": "Session",
+    "description": "Go to an agent, session, workspace or pane"
+   },
+   {
+    "name": "set_note",
+    "title": "Session note: what this session is for or what comes next",
+    "category": "Session",
+    "description": "Write a note for the session: what it is for or what comes next"
+   },
+   {
+    "name": "new_worktree",
+    "title": "New worktree: a branch and a session in this pane's repository",
+    "category": "Session",
+    "description": "Make a worktree session in the focused pane's repository"
+   },
+   {
+    "name": "hints",
+    "title": "Hints: label text on the pane to copy it",
+    "category": "Session",
+    "description": "Label the text on the pane to copy it"
+   },
+   {
+    "name": "toggle_calm",
+    "title": "Calm mode: stop motion and quiet messages",
+    "category": "View",
+    "description": "Calm mode"
+   },
+   {
+    "name": "toggle_scratch",
+    "title": "Scratch: show or hide the scratch terminal",
+    "category": "Session",
+    "description": "Show or hide the scratch terminal"
+   },
+   {
+    "name": "pick_path",
+    "title": "Path: pick a file or folder and type its path",
+    "category": "Session",
+    "description": "Pick a file or folder and type its path at the cursor"
+   },
+   {
+    "name": "display_panes",
+    "title": "Panes: label the panes and focus one",
+    "category": "Session",
+    "description": "Label the panes and focus one by its label"
+   },
+   {
+    "name": "hints_all_panes",
+    "title": "Hints: label text on all panes to copy it",
+    "category": "Session",
+    "description": "Label the text on all panes to copy it"
+   },
+   {
+    "name": "debug_prefix_showkeys",
+    "title": "Toggle show keys",
+    "category": "Session",
+    "description": "Toggle showkeys overlay"
+   },
+   {
+    "name": "toggle_pip",
+    "title": "Picture in picture: pin or unpin the focused pane",
+    "category": "Session",
+    "description": "Pin or unpin the picture-in-picture view"
+   },
+   {
+    "name": "toggle_spotlight",
+    "title": "Toggle spotlight",
+    "category": "Session",
+    "description": "Toggle spotlight"
+   },
+   {
+    "name": "debug_prefix_animations",
+    "title": "Toggle animations",
+    "category": "Session",
+    "description": "Toggle animations"
+   },
+   {
+    "name": "prefix_exit_mode",
+    "title": "Window management mode",
+    "category": "Session",
+    "description": "Leave terminal mode"
+   },
+   {
+    "name": "tape_prefix_review",
+    "title": "Tape: review the project tape",
+    "category": "Session",
+    "description": "Review project tape"
+   },
+   {
+    "name": "toggle_tape_manager",
+    "title": "Open the tape manager",
+    "category": "Session",
+    "description": "Toggle tape manager"
+   },
+   {
+    "name": "prefix_selection",
+    "title": "Enter copy mode",
+    "category": "Session",
+    "description": "Enter copy/scrollback mode"
+   },
+   {
+    "name": "copy_mode_search_forward",
+    "title": "Copy mode: search forward",
+    "category": "Session",
+    "description": "Enter copy mode and search forward"
+   },
+   {
+    "name": "copy_mode_search_backward",
+    "title": "Copy mode: search backward",
+    "category": "Session",
+    "description": "Enter copy mode and search backward"
+   },
+   {
+    "name": "multi_copy_mode",
+    "title": "Multi copy mode",
+    "category": "Session",
+    "description": "Copy mode in every pane of the multifocus set"
+   },
+   {
+    "name": "move_and_follow_1",
+    "title": "Move window to workspace 1",
+    "category": "Window",
+    "description": "Move to workspace 1 and follow"
+   },
+   {
+    "name": "move_and_follow_2",
+    "title": "Move window to workspace 2",
+    "category": "Window",
+    "description": "Move to workspace 2 and follow"
+   },
+   {
+    "name": "move_and_follow_3",
+    "title": "Move window to workspace 3",
+    "category": "Window",
+    "description": "Move to workspace 3 and follow"
+   },
+   {
+    "name": "move_and_follow_4",
+    "title": "Move window to workspace 4",
+    "category": "Window",
+    "description": "Move to workspace 4 and follow"
+   },
+   {
+    "name": "move_and_follow_5",
+    "title": "Move window to workspace 5",
+    "category": "Window",
+    "description": "Move to workspace 5 and follow"
+   },
+   {
+    "name": "move_and_follow_6",
+    "title": "Move window to workspace 6",
+    "category": "Window",
+    "description": "Move to workspace 6 and follow"
+   },
+   {
+    "name": "move_and_follow_7",
+    "title": "Move window to workspace 7",
+    "category": "Window",
+    "description": "Move to workspace 7 and follow"
+   },
+   {
+    "name": "move_and_follow_8",
+    "title": "Move window to workspace 8",
+    "category": "Window",
+    "description": "Move to workspace 8 and follow"
+   },
+   {
+    "name": "move_and_follow_9",
+    "title": "Move window to workspace 9",
+    "category": "Window",
+    "description": "Move to workspace 9 and follow"
+   }
+  ],
+  "harnesses": [
+   {
+    "id": "omp",
+    "name": "oh-my-pi",
+    "command": "omp"
+   },
+   {
+    "id": "aider",
+    "name": "Aider",
+    "command": "aider"
+   },
+   {
+    "id": "amp",
+    "name": "Amp",
+    "command": "amp"
+   },
+   {
+    "id": "antigravity",
+    "name": "Antigravity",
+    "command": "agy"
+   },
+   {
+    "id": "claude-code",
+    "name": "Claude Code",
+    "command": "claude"
+   },
+   {
+    "id": "cline",
+    "name": "Cline",
+    "command": "cline"
+   },
+   {
+    "id": "codex",
+    "name": "Codex",
+    "command": "codex"
+   },
+   {
+    "id": "copilot",
+    "name": "GitHub Copilot",
+    "command": "copilot"
+   },
+   {
+    "id": "crush",
+    "name": "Crush",
+    "command": "crush"
+   },
+   {
+    "id": "cursor-agent",
+    "name": "Cursor Agent",
+    "command": "cursor-agent"
+   },
+   {
+    "id": "devin",
+    "name": "Devin",
+    "command": "devin"
+   },
+   {
+    "id": "droid",
+    "name": "Droid",
+    "command": "droid"
+   },
+   {
+    "id": "gemini-cli",
+    "name": "Gemini CLI",
+    "command": "gemini"
+   },
+   {
+    "id": "goose",
+    "name": "goose",
+    "command": "goose"
+   },
+   {
+    "id": "grok",
+    "name": "Grok",
+    "command": "grok"
+   },
+   {
+    "id": "hermes",
+    "name": "Hermes",
+    "command": "hermes"
+   },
+   {
+    "id": "kilo",
+    "name": "Kilo Code",
+    "command": "kilo"
+   },
+   {
+    "id": "kimi",
+    "name": "Kimi",
+    "command": "kimi"
+   },
+   {
+    "id": "kiro",
+    "name": "Kiro",
+    "command": "kiro-cli"
+   },
+   {
+    "id": "letta",
+    "name": "Letta",
+    "command": "letta"
+   },
+   {
+    "id": "maki",
+    "name": "Maki",
+    "command": "maki"
+   },
+   {
+    "id": "opencode",
+    "name": "opencode",
+    "command": "opencode"
+   },
+   {
+    "id": "pi",
+    "name": "Pi",
+    "command": "pi"
+   },
+   {
+    "id": "qoder",
+    "name": "Qoder",
+    "command": "qoder"
+   },
+   {
+    "id": "qwen",
+    "name": "Qwen Code",
+    "command": "qwen"
+   },
+   {
+    "id": "vibe",
+    "name": "Mistral Vibe",
+    "command": "vibe"
+   }
+  ]
+ },
+ "options": {
+  "message": "command executed",
+  "options": [
+   {
+    "default": "true",
+    "description": "After an answer in the agents view, move the cursor to the next agent that needs you. Off keeps the cursor on the agent you answered.",
+    "path": "agents.answer_advance",
+    "section": "agents",
+    "type": "bool"
+   },
+   {
+    "default": "true",
+    "description": "Agents, the Inbox, mail and approvals. Turn off to keep only the multiplexer.",
+    "path": "agents.enabled",
+    "section": "agents",
+    "type": "bool"
+   },
+   {
+    "default": "false",
+    "description": "Fold the Working group of the agents view. F folds or opens a group, and the view keeps that choice.",
+    "path": "agents.fold_working",
+    "section": "agents",
+    "type": "bool"
+   },
+   {
+    "default": "false",
+    "description": "Ask the agents that start-agent starts to write reply markers, such as [[Done]] and [[Failed: 3 tests]]. The agents view shows each marker as a coloured label. It applies to Claude Code, which takes an added system prompt.",
+    "path": "agents.reply_markers",
+    "section": "agents",
+    "type": "bool"
+   },
+   {
+    "default": "true",
+    "description": "Alt plus left-drag moves a pane",
+    "path": "appearance.alt_drag",
+    "section": "appearance",
+    "type": "bool"
+   },
+   {
+    "default": "0",
+    "description": "The ACP version a pane start-agent --protocol acp opens asks the agent for: 1, or 2, a draft of the spec. An agent that speaks only version 1 still works when 2 is asked for. The daemon reads it when it starts a protocol pane",
+    "max": 2,
+    "min": 1,
+    "path": "agents.acp_version",
+    "section": "agents",
+    "type": "int"
+   },
+   {
+    "default": "120",
+    "description": "Seconds ask-human waits for your answer when the agent names no timeout. The question stays after the wait. 0 uses 120",
+    "max": 3600,
+    "min": 0,
+    "path": "agents.ask_wait_seconds",
+    "section": "agents",
+    "type": "int",
+    "unit": "s"
+   },
+   {
+    "default": "0",
+    "description": "The deepest pane that a chain of agents may start. A pane that you open is at depth 0, and an agent that it starts is at depth 1. The daemon refuses a start past this depth, whatever grants the caller holds. 0 sets no cap. The daemon reads it when it starts and when the file changes.",
+    "max": 8,
+    "min": 0,
+    "path": "agents.max_depth",
+    "section": "agents",
+    "type": "int"
+   },
+   {
+    "default": "0",
+    "description": "The most rows a multi-line editor grows to before it scrolls: a reply to an agent or to many, a mail draft and a new agent's task. 0 keeps each editor's own: 8 for a reply, 6 for mail, 3 for a task. An editor never takes more rows than its view has, and alt+m in it takes all of them.",
+    "max": 200,
+    "min": 0,
+    "path": "agents.reply_rows",
+    "section": "agents",
+    "type": "int",
+    "unit": "rows"
+   },
+   {
+    "default": "10",
+    "description": "Seconds after a dismiss, a snooze or a queued reply that u takes it back. 0 uses 10",
+    "max": 300,
+    "min": 0,
+    "path": "agents.undo_window_seconds",
+    "section": "agents",
+    "type": "int",
+    "unit": "s"
+   },
+   {
+    "accepted": [
+     "on",
+     "off"
+    ],
+    "default": "on",
+    "description": "Whether ssh and git in a pane ask you for a passphrase in the Inbox when they have no terminal, as in an agent's command. A pane whose environment already names an SSH_ASKPASS program keeps it. The daemon reads it when it starts a pane",
+    "path": "agents.askpass",
+    "section": "agents",
+    "type": "string"
+   },
+   {
+    "accepted": [
+     "auto",
+     "side",
+     "sheet",
+     "off"
+    ],
+    "default": "auto",
+    "description": "Where the task board shows the focused card's preview: beside the columns, over them, beside them on a wide screen and over them otherwise, or never. Space on a card opens and closes it.",
+    "path": "agents.card_preview",
+    "section": "agents",
+    "type": "string"
+   },
+   {
+    "accepted": [
+     "auto",
+     "picture",
+     "text"
+    ],
+    "default": "auto",
+    "description": "How the agents view and quick look draw a Mermaid block: picture for kitty graphics, text for box-drawing text, or auto for a picture where the terminal has kitty graphics. The header of a block switches that block.",
+    "path": "agents.mermaid",
+    "section": "agents",
+    "type": "string"
+   },
+   {
+    "accepted": [
+     "on",
+     "off"
+    ],
+    "default": "on",
+    "description": "Whether the start hint tells an agent to name its pane after its task. Off leaves that line out and tells the agent not to rename its pane or its session, so the title the program sets and the session's label stay as they are. A running agent keeps the hint it got at its start.",
+    "path": "agents.name_hint",
+    "section": "agents",
+    "type": "string"
+   },
+   {
+    "accepted": [
+     "column",
+     "strip",
+     "auto"
+    ],
+    "default": "column",
+    "description": "How the agents view shows its list on a wide screen: a column beside the focus, a strip of chips above it, or a strip for two agents or fewer. The \\ key switches it, and the view keeps that choice.",
+    "path": "agents.view_list",
+    "section": "agents",
+    "type": "string"
+   },
+   {
+    "default": "true",
+    "deprecated": "folded into appearance.motion on load (false is none); set appearance.motion",
+    "description": "Animate UI transitions instead of applying them instantly",
+    "path": "appearance.animations_enabled",
+    "section": "appearance",
+    "type": "bool"
+   },
+   {
+    "default": "false",
+    "deprecated": "superseded by appearance.show_clock, which says the same thing the right way round",
+    "description": "Hide the clock overlay",
+    "path": "appearance.hide_clock",
+    "section": "dock",
+    "type": "bool"
+   },
+   {
+    "default": "",
+    "description": "The width of the task board's preview panel: a number of cells, such as 70, or a share of the view, such as 40%. Empty is 40%, at least 44 and at most 96 cells. A drag on the edge of the panel changes it, and the view keeps that choice.",
+    "path": "agents.card_preview_width",
+    "section": "agents",
+    "type": "string"
+   },
+   {
+    "default": "",
+    "description": "The width of the agents view's list: a number of cells, such as 52, or a share of the view, such as 30%. Empty follows the screen. The < and > keys and a drag on the edge of the list change it, and the view keeps that choice.",
+    "path": "agents.list_width",
+    "section": "agents",
+    "type": "string"
+   },
+   {
+    "accepted": [
+     "rounded",
+     "normal",
+     "thick",
+     "double",
+     "block",
+     "outer-half-block",
+     "inner-half-block",
+     "ascii",
+     "hidden",
+     "glyphs"
+    ],
+    "default": "rounded",
+    "description": "Border style drawn around every pane",
+    "path": "appearance.border_style",
+    "section": "appearance",
+    "type": "string"
+   },
+   {
+    "accepted": [
+     "bottom",
+     "top",
+     "hidden"
+    ],
+    "default": "top",
+    "description": "Edge the dock sits on, or hidden",
+    "path": "appearance.dockbar_position",
+    "section": "dock",
+    "type": "string"
+   },
+   {
+    "default": "",
+    "description": "Colour theme name. Empty follows Omarchy when it is installed, else keeps your terminal's colours. none always keeps them.",
+    "path": "appearance.theme",
+    "section": "appearance",
+    "type": "string"
+   }
+  ]
+ },
+ "attention": {
+  "boot_id": "434b052c3156e1b5",
+  "counts": {
+   "approval": 0,
+   "ask": 0,
+   "errored": 0,
+   "finished": 0,
+   "held_mail": 0,
+   "mail": 0,
+   "outbox": 0,
+   "plan": 0,
+   "question": 0,
+   "resume": 0
+  },
+  "items": [],
+  "message": "command executed",
+  "seq": 52,
+  "success": true,
+  "total": 0,
+  "with_parent": 0
+ },
+ "buffers": {
+  "buffers": [],
+  "bytes": 0,
+  "limit": 20,
+  "max_bytes": 16777216,
+  "message": "command executed",
+  "success": true,
+  "total": 0
+ },
+ "agents": {
+  "agents": [],
+  "human_inbox": "human",
+  "human_unread": 0,
+  "message": "command executed",
+  "session": "main",
+  "success": true,
+  "total": 0
+ },
+ "themes": {
+  "active": "noctalia",
+  "active_source": "config",
+  "matched": 2,
+  "message": "command executed",
+  "omarchy": {
+   "dir": "/home/user/.local/state/omarchy/current",
+   "followed": false,
+   "installed": true,
+   "theme": "Noctalia"
+  },
+  "session": "main",
+  "success": true,
+  "themes": [
+   "nord",
+   "nord_light"
+  ],
+  "themes_dir": "/home/user/.config/tuios/themes",
+  "total": 352
+ }
+}
